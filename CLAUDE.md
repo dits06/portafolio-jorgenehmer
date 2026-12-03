@@ -20,6 +20,6 @@
 ## Forma de trabajo
 - El sitio está publicado en jorgenehmer.com. Las 7 etapas del traspaso están terminadas.
 - Cambios (textos, imágenes, ajustes): una sesión por tanda de cambios. Al terminar: `npm run build` sin advertencias, revisar con capturas en 375 y 1440 px (contra Figma si el cambio viene de ahí), listar diferencias y hacer commit en main.
-- Un push a main publica el sitio en Vercel: pedir confirmación antes de cada push y, después, revisar que el deploy termine.
+- Un push a main publica el sitio en Vercel: pedir confirmación antes de cada push. No revisar el deploy después; Jorge lo revisa.
 - Algo grande (por ejemplo, la versión en inglés) va en su propia sesión, como las etapas.
 - No cambiar el header circuito JN salvo para integrarlo.
